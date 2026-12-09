@@ -54,7 +54,8 @@ is missing is listed as open, not described as finished.
    such a test, inject a plausible bug and confirm the test fails.
 4. **An independent review precedes "done".** A fresh agent with no stake in the implementation,
    given the code and the specification but not the author's conclusions, looks for inputs that
-   break it. Its findings are fixed or listed as open before the feature is reported done.
+   break it. Its findings are fixed or listed as open before the feature is reported done. This
+   is the completion check on the finished feature; intermediate stages need no separate reviewer.
 
 ## Checks
 
